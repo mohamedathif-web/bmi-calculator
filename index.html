@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>javascript exercise</title>
+    <link rel="stylesheet" href="css/index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet"/>
+  </head>
+  <body>
+    <div class="main-content">
+      <div class="bmi-mainimage">
+        <h1>BMI</h1>
+        <p>body mass <br> index </p>
+      </div>
+      <div class="calculation-image">
+        <div class="weight-section">
+          <p>WEIGHT</p>
+          <div class="calculation-heightweight">
+            <div class="vertical-line"></div>
+            <input type="text" class="input-weight weight-height" id="weight" placeholder="Enter in kg" required onkeydown="numbersOnly (event)"/>
+          </div>
+          <div class="horizontal-line"></div>
+        </div>
+        <div class="weight-section weight-alone">
+          <p>HEIGHT</p>
+          <div class="calculation-heightweight">
+            <div class="vertical-line"></div>
+            <input type="text" class="input-weight weight-height" id="height" placeholder="Enter in cm" required onkeydown="numbersOnly (event) "/>
+          </div>
+          <div class="horizontal-line"></div>
+        </div>
+        <div class="calculation-bmi">
+          <h1 class="bmi-value" id="value">25.4</h1>
+          <p class="bmi-text">BMI</p>
+        </div>
+        <div id="result">WEIGHT CATEGORY</div>
+        <div class="calculate-button">
+          <button class="calculate" onclick="requirement (); inputValidation (); inputCalculation ();">
+            CALCULATE
+          </button>
+        </div>
+      </div>
+      <div class="shadow-image"></div>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>

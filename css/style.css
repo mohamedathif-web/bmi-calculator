@@ -1,0 +1,142 @@
+.bmi-mainimage {
+    width: 330px;
+    height: 340px;
+    background-color: #C91105;
+}
+
+.calculation-image {
+    width: 390px;
+    height: 530px;
+    background-color: #FFFFFF;
+}
+
+.main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 95px;
+}
+
+.bmi-mainimage > h1 {
+    font-size: 110px;
+    font-weight: 800;
+    color: #FFFFFF;
+    margin-left: 25px;
+    margin-top: 0px
+}
+
+.bmi-mainimage > p {
+    font-size: 30px;
+    color: #FFFFFF;
+    margin-left: 30px;
+    letter-spacing: 0.2px;
+    word-spacing: 0.4px;
+    font-weight: 200;
+    line-height: 35px;
+    margin-top: -100px;
+}
+
+.weight-section {
+    margin-left: 50px;
+    margin-top: 80px;
+}
+
+.calculation-heightweight {
+    display: flex;
+    column-gap: 8px;
+}
+
+.weight-height {
+    font-size: 45px;
+    width: 270px;
+    border: none;
+    outline: none;
+    font-weight: 800;
+    transform: translateY(-2px);
+    background-color: transparent;
+    font-family: "Poppins", sans-serif;
+    color: #BFBFBF;
+}
+
+.vertical-line {
+    width: 2px;
+    height: 35px;
+    background-color: black;
+    transform: translateY(16px);
+}
+
+.horizontal-line {
+    width: 280px;
+    height: 0.5px;
+    background-color: #585656;
+    margin-left: -1px;
+    transform: translateY(-7px);
+}
+
+.weight-height::placeholder {
+    color: #BFBFBF;
+}
+
+.weight-section > p {
+    font-size: 11px;
+    font-weight: 600;
+    transform: translateY(20px);
+    margin-left: -1px;
+}
+
+.weight-alone {
+    margin-top: 30px;
+}
+
+.calculation-bmi {
+    display: flex;
+    align-items: baseline;
+    column-gap: 4px;
+    margin-left: 48px;
+    margin-top: 10px;
+}
+
+.bmi-value {
+    font-size: 48px;
+}
+
+.bmi-text {
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.calculate {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    padding: 10px 133px;
+    border: none;
+    color: #FFFFFF;
+    background-color: #D4140F;
+    font-size: 16px;
+}
+
+.calculate-button {
+    text-align: center;
+    margin-top: 30px;
+}
+
+#result {
+    margin-top: -40px;
+    margin-left: 50px;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.bmi-mainimage {
+    box-shadow: 50px 20px 30px 0px rgba(0, 0, 0, 0.9);
+}
+
+.calculation-image {
+    box-shadow: 0px 30px 20px -10px rgba(0, 0, 0, 1);
+}
+
+.shadow-image {
+    width: 15px;
+    height: 340px;
+    background-color: #C91105;
+}
